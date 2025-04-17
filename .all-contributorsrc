@@ -1,0 +1,45 @@
+{
+  "projectName": "react",
+  "projectOwner": "build-in-blocks",
+  "repoType": "github",
+  "repoHost": "https://github.com",
+  "files": [
+    "README.md"
+  ],
+  "imageSize": 100,
+  "commit": false,
+  "contributorsPerLine": 6,
+  "contributorsSortAlphabetically": true,
+  "skipCi": true,
+  "contributors": [
+    {
+      "login": "KBandipo",
+      "name": "Bandipo Kehinde",
+      "avatar_url": "https://avatars.githubusercontent.com/u/138725926?v=4",
+      "profile": "https://github.com/KBandipo",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "Ifycode",
+      "name": "Mary @Ifycode",
+      "avatar_url": "https://avatars.githubusercontent.com/u/45185388?v=4",
+      "profile": "https://github.com/Ifycode",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "Akpjunior94",
+      "name": "Akpan Abraham",
+      "avatar_url": "https://avatars.githubusercontent.com/u/56775903?v=4",
+      "profile": "https://github.com/Akpjunior94",
+      "contributions": [
+        "code"
+      ]
+    }
+  ],
+  "commitConvention": "angular",
+  "commitType": "docs"
+}
